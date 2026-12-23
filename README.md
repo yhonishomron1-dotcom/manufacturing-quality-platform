@@ -223,10 +223,12 @@ The application is intended solely for educational, portfolio, and demonstration
 ---
 
 ## Licence
-
-Released under the MIT License.
-
-See the `LICENSE` file for details.
+<br>
+Copyright © 2026 Yhoni D. Shomron. All Rights Reserved.
+<br>
+This project is proprietary intellectual property. Unauthorised copying, modification, redistribution, or commercial use is prohibited without prior written permission.
+<br>
+See the `LICENSE` file for full terms.
 
 ---
 
